@@ -240,6 +240,11 @@ Run the production client build:
 npm run build
 ```
 
+Run the mongo db first: this section is for my self....
+```powershell
+C:\mongodb\mongodb-win32-x86_64-windows-8.3.9\bin\mongod.exe --dbpath C:\data\db
+```
+
 The project currently has no dedicated lint script; syntax checks are included in the development verification workflow.
 
 See [DESIGN.md](DESIGN.md) for the system-design explanation and scaling trade-offs.
