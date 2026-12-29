@@ -2,7 +2,7 @@
 
 **Full-stack link management and click analytics** · React · Express · MongoDB
 
-[System design](DESIGN.md) · [Local setup](#setup) · [API reference](#api-documentation) · [Testing](#testing) · [Developer](https://github.com/Aman07coder)
+[System design](DESIGN.md) · [Local setup](#setup) · [API reference](#api-documentation) · [Testing](#testing) · [CI workflow](.github/workflows/ci.yml) · [Developer](https://github.com/Aman07coder)
 
 ---
 
@@ -231,6 +231,8 @@ curl.exe -i "http://localhost:5000/<shortCode>"
 ```
 
 ## Testing
+
+The [CI workflow](.github/workflows/ci.yml) is configured to run the API integration suite and the production frontend build on pushes to `main` and pull requests. The API tests use an ephemeral MongoDB instance and do not require production credentials.
 
 Run the backend integration suite:
 
