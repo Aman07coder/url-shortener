@@ -1,5 +1,11 @@
 # URL Shortener
 
+**Full-stack link management and click analytics** · React · Express · MongoDB
+
+[System design](DESIGN.md) · [Local setup](#setup) · [API reference](#api-documentation) · [Testing](#testing) · [Developer](https://github.com/Aman07coder)
+
+---
+
 A production-style full-stack URL shortener with a React dashboard, an Express API, MongoDB persistence, click analytics, expiration support, and security-focused request handling.
 
 ## Features
@@ -240,10 +246,7 @@ Run the production client build:
 npm run build
 ```
 
-Run the mongo db first: this section is for my self....
-```powershell
-C:\mongodb\mongodb-win32-x86_64-windows-8.3.9\bin\mongod.exe --dbpath C:\data\db
-```
+For local development, start your MongoDB service before running the server, or use a hosted MongoDB connection string.
 
 The project currently has no dedicated lint script; syntax checks are included in the development verification workflow.
 
